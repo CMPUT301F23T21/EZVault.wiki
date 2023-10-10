@@ -1,4 +1,5 @@
-Name | CCID | GitHub 
+Name | CCID | GitHub Username
 1. Elwin Shen | elwin1 | ElwinCoding
 2. Elton Vuong | elton | Eltonvuong
 3. Corbin Beck | cgbeck | nortif8
+4. Nicholas Maodus | maodus | maodus
