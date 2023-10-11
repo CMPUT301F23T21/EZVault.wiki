@@ -1,7 +1,5 @@
-Tuesday Oct 10, Lab time
-
-Assigned tasks to each group member.
+Assigned tasks from project part 2 to each team member.
 
 1. Product Backlog: Keith and Corbin
 2. UI Mockup and Storyboard: Elwin and Cathy/Ziyan and Elton
-3. OOA: Nick
+3. Object oriented analysis: Nick
