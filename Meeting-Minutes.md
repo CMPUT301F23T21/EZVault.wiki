@@ -1,4 +1,5 @@
 # 2023‐10‐10
+
 Assigned tasks from project part 2 to each team member.
 
 1. Product Backlog: Keith and Corbin
