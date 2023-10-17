@@ -5,3 +5,6 @@ Assigned tasks from project part 2 to each team member.
 1. Product Backlog: Keith and Corbin
 2. UI Mockup and Storyboard: Elwin and Cathy/Ziyan and Elton
 3. Object oriented analysis: Nick
+
+# 2023-10-17
+TODO
