@@ -2,7 +2,7 @@
 
 TODO
 
-# Stroy Board
+# Story Board
 
 TODO
 
