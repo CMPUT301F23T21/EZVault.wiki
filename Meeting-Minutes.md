@@ -8,3 +8,4 @@ Assigned tasks from project part 2 to each team member.
 
 # 2023-10-17
 TODO
+Plan to start on implementation.
