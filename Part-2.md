@@ -1,8 +1,8 @@
-# Backlog
+# Mock up
 
 TODO
 
-# Mock up
+# Stroy Board
 
 TODO
 
