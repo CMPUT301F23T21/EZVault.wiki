@@ -355,6 +355,73 @@ TODO
 
 <h3> Still need to think about scanning and other camera related stuff...</h3>
 
+<table>
+  <tr>
+    <th colspan="2">Barcode</th>
+  </tr>
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Stores barcode data</td>
+    <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">BarcodeScanner</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Scans for barcodes from an image</td>
+    <td>Image</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Barcode</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">SerialNumberScanner</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Scans for serial numbers from an image</td>
+    <td>Image</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th colspan="2">BarcodeLookup</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Looks up information on an item based on barcode</td>
+    <td>Barcode</td>
+  </tr>
+</table>
 
 ## User
 
@@ -391,38 +458,6 @@ TODO
     <td></td>
   </tr>
 
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">BarcodeScanner</th>
-  </tr>
-
-  <tr>
-    <th>Responsibilities</th>
-    <th>Collaborators</th>
-  </tr>
-
-  <tr>
-    <td>Scans for barcodes from an image</td>
-    <td>Image</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th colspan="2">SerialNumberScanner</th>
-  </tr>
-
-  <tr>
-    <th>Responsibilities</th>
-    <th>Collaborators</th>
-  </tr>
-
-  <tr>
-    <td>Scans for serial numbers from an image</td>
-    <td>Image</td>
-  </tr>
 </table>
 
 <br/>
