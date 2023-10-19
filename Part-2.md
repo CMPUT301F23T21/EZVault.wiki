@@ -393,6 +393,38 @@ TODO
 
 </table>
 
+<table>
+  <tr>
+    <th colspan="2">BarcodeScanner</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Scans for barcodes from an image</td>
+    <td>Image</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">SerialNumberScanner</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Scans for serial numbers from an image</td>
+    <td>Image</td>
+  </tr>
+</table>
+
 <br/>
 <!-- USER LOGIN-->
 
