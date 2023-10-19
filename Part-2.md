@@ -12,6 +12,10 @@ TODO
 
 # CRC Cards
 
+
+## Items
+<!-- ITEM -->
+
 <table>
   <tr>
     <th colspan="2">Item</th>
@@ -23,31 +27,273 @@ TODO
   </tr>
 
   <tr>
-    <td>Date of Purchase</td>
+    <td>Has a date of purchase</td>
     <td>TBD</td>
   </tr>
+
   <tr>
-    <td>Description</td>
+    <td>Has a description</td>
     <td></td>
   </tr>
+
   <tr>
-    <td>Make</td>
+    <td>Has a make</td>
     <td></td>
   </tr>
+
   <tr>
-    <td>Model</td>
+    <td>Has a model</td>
     <td></td>
   </tr>
+
   <tr>
-    <td>Serial Number (if possible)</td>
+    <td>Can have a serial number</td>
     <td></td>
   </tr>
+
   <tr>
-    <td>Estimated Value</td>
+    <td>Has an estimated value</td>
     <td></td>
   </tr>
+
   <tr>
-    <td>Comment</td>
+    <td>Has a user comment</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Has a list of tags</td>
     <td></td>
   </tr>
 </table>
+
+<br/>
+<!-- ITEM LIST -->
+
+<table>
+  <tr>
+    <th colspan="2">ItemList</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Keep track of all user added items</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Keep track of items that are currently selected by the user</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Apply tags to currently selected items</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Handle and respond to the addition and deletion of items</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Notify the item synchronizer to update when<br/> additions/deletions are made to items or item details</td>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+<!-- LIST APPRAISER-->
+
+<table>
+  <tr>
+    <th colspan="2">ListAppraiser</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Generate an estimated value of an entire item list</td>
+    <td>TBD</td>
+  </tr>
+</table>
+
+<br/>
+<!-- ITEM SORTER-->
+
+<table>
+  <tr>
+    <th colspan="2">ItemSorter</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Sort items by date of purchase</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Sort items by description</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Sort items by make</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Sort items by estimated value</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Sort items by tag</td>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+<!-- ITEM FILTER-->
+
+<table>
+  <tr>
+    <th colspan="2">ItemFilter</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Filter items based on date range</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Filter items based on description key words</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Filter items based on make</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Filter items based on tag</td>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+<!-- ITEM SYNC-->
+
+<table>
+  <tr>
+    <th colspan="2">ItemSync</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Synchronize additions and deletions to item list with the database</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Synchronize changes to item details with the database</td>
+    <td></td>
+  </tr>
+</table>
+
+## Tags
+<!-- Tag -->
+
+<table>
+  <tr>
+    <th colspan="2">Tag</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Has a name</td>
+    <td>TBD</td>
+  </tr>
+</table>
+
+<br/>
+<!-- TAG SYNC-->
+
+<table>
+  <tr>
+    <th colspan="2">TagSync</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Synchronize tag additions and deletions with database</td>
+    <td>TBD</td>
+  </tr>
+</table>
+
+<br/>
+<!-- TAG MANAGER-->
+
+<table>
+  <tr>
+    <th colspan="2">TagManager</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Keep track of all user created tags</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Create and keep track of newly created tags</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Delete tags</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Notify tag database to update on additions/deletions to tags</td>
+    <td></td>
+  </tr>
+</table>
+
+## Camera
+
+## User
