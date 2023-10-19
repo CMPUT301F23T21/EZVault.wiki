@@ -65,6 +65,11 @@ TODO
     <td>Has a list of tags</td>
     <td></td>
   </tr>
+
+  <tr>
+    <td>Has a list of photographs</td>
+    <td></td>
+  </tr>
 </table>
 
 <br/>
@@ -236,7 +241,7 @@ TODO
   </tr>
 
   <tr>
-    <td>Has a name</td>
+    <td>Has an identifier</td>
     <td>TBD</td>
   </tr>
 </table>
@@ -296,4 +301,119 @@ TODO
 
 ## Camera
 
+<!-- CAMERA PROVIDER-->
+
+<table>
+  <tr>
+    <th colspan="2">CameraProvider</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Check to make sure camera is supported on device</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Offer access to the device's camera for other components to utilize</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Expose the camera's current frame</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Capture an image of the camera's current frame</td>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+<!-- CAMERA PROVIDER-->
+
+<table>
+  <tr>
+    <th colspan="2">Image</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Has serializable byte data of a camera capture</td>
+    <td>TBD</td>
+  </tr>
+</table>
+
+<h3> Still need to think about scanning and other camera related stuff...</h3>
+
+
 ## User
+
+<br/>
+<!-- USER CREATE-->
+
+<table>
+  <tr>
+    <th colspan="2">UserCreate</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Allow user to choose a unique name</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Make sure user's name isn't taken</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Assign user a unique identifier</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Add the new user to the database</td>
+    <td></td>
+  </tr>
+
+</table>
+
+<br/>
+<!-- USER LOGIN-->
+
+<table>
+  <tr>
+    <th colspan="2">UserLogin</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Verify that the user has an account</td>
+    <td>TBD</td>
+  </tr>
+
+  <tr>
+    <td>Load the user's data from the database</td>
+    <td></td>
+  </tr>
+
+</table>
