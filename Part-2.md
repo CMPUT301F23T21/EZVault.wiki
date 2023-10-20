@@ -12,7 +12,8 @@ see Projects
 
 
 # Story Board
-![Arrows!](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/5c76295c-8c26-4013-a185-2a875469e604)
+![Arrows](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/7ad118a7-8922-4f71-be84-824bf321ea0e)
+
 
 
 # CRC Cards
