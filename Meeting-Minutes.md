@@ -7,5 +7,6 @@ Assigned tasks from project part 2 to each team member.
 3. Object oriented analysis: Nick
 
 # 2023-10-17
-TODO
+Completion of backlog, partial completion of object oriented analysis and UI mockup/storyboard.
+
 Plan to start on implementation.
