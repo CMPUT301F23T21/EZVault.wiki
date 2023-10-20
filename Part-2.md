@@ -4,11 +4,10 @@ see Projects
 
 # Mock up
 
-TODO
+TODO Screenshots
 
 # Story Board
-Link to [Figma](https://www.figma.com/file/xiKwpXFIKws1C92I6TcyOg/EZGuard-UI?type=design&node-id=0%3A1&mode=design&t=XIdnKUvkpj3LKNeu-1)
-TODO
+TODO Screenshot
 
 # CRC Cards
 
