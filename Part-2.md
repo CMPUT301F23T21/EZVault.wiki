@@ -4,6 +4,7 @@ see Projects
 
 # Mock up
 ![Login_screen](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/2264b558-1bfa-40e4-8616-fd26cc75a230)
+![image](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/86234330-cbb1-4fc9-aafe-ce2116514c3d)
 
 # Story Board
 
