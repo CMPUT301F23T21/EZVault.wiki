@@ -10,3 +10,5 @@ Assigned tasks from project part 2 to each team member.
 Completion of backlog, partial completion of object oriented analysis and UI mockup/storyboard.
 
 Plan to start on implementation.
+
+# 2023-10-24
