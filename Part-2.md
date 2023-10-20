@@ -7,6 +7,8 @@ see Projects
 TODO Screenshots
 
 # Story Board
+![Login_screen](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/2264b558-1bfa-40e4-8616-fd26cc75a230)
+
 TODO Screenshot
 
 # CRC Cards
