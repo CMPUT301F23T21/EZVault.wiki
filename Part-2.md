@@ -7,7 +7,7 @@ see Projects
 TODO
 
 # Story Board
-Link to [Figma] (https://www.figma.com/file/xiKwpXFIKws1C92I6TcyOg/EZGuard-UI?type=design&node-id=0%3A1&mode=design&t=XIdnKUvkpj3LKNeu-1)
+Link to [Figma](https://www.figma.com/file/xiKwpXFIKws1C92I6TcyOg/EZGuard-UI?type=design&node-id=0%3A1&mode=design&t=XIdnKUvkpj3LKNeu-1)
 TODO
 
 # CRC Cards
