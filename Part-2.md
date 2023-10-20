@@ -4,7 +4,12 @@ see Projects
 
 # Mock up
 ![Login_screen](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/2264b558-1bfa-40e4-8616-fd26cc75a230)
-![image](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/86234330-cbb1-4fc9-aafe-ce2116514c3d)
+![Home Page](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/86234330-cbb1-4fc9-aafe-ce2116514c3d)
+![Filter/Sort](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/181c946c-6932-46d9-9be9-7c745e1ce0ef)
+![Tags](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/efe4cdd0-48a1-47d4-9294-da59a7f93801)
+![Deleting](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/6aaafe4a-5bb8-49a0-a549-44a14246a7f0)
+
+
 
 # Story Board
 
