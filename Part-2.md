@@ -27,12 +27,12 @@ TODO Screenshot
 
   <tr>
     <td>Has a date of purchase</td>
-    <td>TBD</td>
+    <td>Tag</td>
   </tr>
 
   <tr>
     <td>Has a description</td>
-    <td></td>
+    <td>Image</td>
   </tr>
 
   <tr>
@@ -66,7 +66,7 @@ TODO Screenshot
   </tr>
 
   <tr>
-    <td>Has a list of photographs</td>
+    <td>Has a list of images</td>
     <td></td>
   </tr>
 </table>
@@ -86,26 +86,31 @@ TODO Screenshot
 
   <tr>
     <td>Keep track of all user added items</td>
-    <td>TBD</td>
+    <td>ItemSync</td>
   </tr>
 
   <tr>
     <td>Keep track of items that are currently selected by the user</td>
-    <td></td>
+    <td>Tag</td>
   </tr>
 
   <tr>
-    <td>Apply tags to currently selected items</td>
-    <td></td>
+    <td>Apply and remove tags to currently selected items</td>
+    <td>CameraProvider</td>
   </tr>
 
   <tr>
     <td>Handle and respond to the addition and deletion of items</td>
-    <td></td>
+    <td>Image</td>
   </tr>
 
   <tr>
     <td>Notify the item synchronizer to update when<br/> additions/deletions are made to items or item details</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Apply and remove images to currently selected items</td>
     <td></td>
   </tr>
 </table>
@@ -125,7 +130,7 @@ TODO Screenshot
 
   <tr>
     <td>Generate an estimated value of an entire item list</td>
-    <td>TBD</td>
+    <td>ItemList</td>
   </tr>
 </table>
 
@@ -144,12 +149,12 @@ TODO Screenshot
 
   <tr>
     <td>Sort items by date of purchase</td>
-    <td>TBD</td>
+    <td>ItemList</td>
   </tr>
 
   <tr>
     <td>Sort items by description</td>
-    <td></td>
+    <td>Tag</td>
   </tr>
 
   <tr>
@@ -183,12 +188,12 @@ TODO Screenshot
 
   <tr>
     <td>Filter items based on date range</td>
-    <td>TBD</td>
+    <td>ItemList</td>
   </tr>
 
   <tr>
     <td>Filter items based on description key words</td>
-    <td></td>
+    <td>Tag</td>
   </tr>
 
   <tr>
@@ -217,12 +222,22 @@ TODO Screenshot
 
   <tr>
     <td>Synchronize additions and deletions to item list with the database</td>
-    <td>TBD</td>
+    <td>ItemList</td>
   </tr>
 
   <tr>
     <td>Synchronize changes to item details with the database</td>
+    <td>Image</td>
+  </tr>
+
+  <tr>
     <td></td>
+    <td>Tag</td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>UserData</td>
   </tr>
 </table>
 
@@ -241,7 +256,7 @@ TODO Screenshot
 
   <tr>
     <td>Has an identifier</td>
-    <td>TBD</td>
+    <td></td>
   </tr>
 </table>
 
@@ -260,8 +275,17 @@ TODO Screenshot
 
   <tr>
     <td>Synchronize tag additions and deletions with database</td>
-    <td>TBD</td>
+    <td>Tag</td>
   </tr>
+  <tr>
+    <td></td>
+    <td>TagManager</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>UserData</td>
+  </tr>
+
 </table>
 
 <br/>
@@ -279,12 +303,12 @@ TODO Screenshot
 
   <tr>
     <td>Keep track of all user created tags</td>
-    <td>TBD</td>
+    <td>Tag</td>
   </tr>
 
   <tr>
     <td>Create and keep track of newly created tags</td>
-    <td></td>
+    <td>TagSync</td>
   </tr>
 
   <tr>
@@ -314,7 +338,7 @@ TODO Screenshot
 
   <tr>
     <td>Check to make sure camera is supported on device</td>
-    <td>TBD</td>
+    <td>Image</td>
   </tr>
 
   <tr>
@@ -334,7 +358,7 @@ TODO Screenshot
 </table>
 
 <br/>
-<!-- CAMERA PROVIDER-->
+<!-- IMAGE-->
 
 <table>
   <tr>
@@ -348,11 +372,12 @@ TODO Screenshot
 
   <tr>
     <td>Has serializable byte data of a camera capture</td>
-    <td>TBD</td>
+    <td></td>
   </tr>
 </table>
 
-<h3> Still need to think about scanning and other camera related stuff...</h3>
+<br/>
+<!-- Barcode -->
 
 <table>
   <tr>
@@ -369,6 +394,9 @@ TODO Screenshot
   </tr>
 </table>
 
+<br/>
+<!-- BARCODE SCANNER -->
+
 <table>
   <tr>
     <th colspan="2">BarcodeScanner</th>
@@ -381,6 +409,10 @@ TODO Screenshot
 
   <tr>
     <td>Scans for barcodes from an image</td>
+    <td>CameraProvider</td>
+  </tr>
+  <tr>
+    <td></td>
     <td>Image</td>
   </tr>
   <tr>
@@ -388,6 +420,9 @@ TODO Screenshot
     <td>Barcode</td>
   </tr>
 </table>
+
+<br/>
+<!-- SERIAL NUMBER SCANNER-->
 
 <table>
   <tr>
@@ -401,10 +436,20 @@ TODO Screenshot
 
   <tr>
     <td>Scans for serial numbers from an image</td>
+    <td>CameraProvider</td>
+  </tr>
+  <tr>
+    <td>Updates the serial number for an item if it is valid</td>
     <td>Image</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Item</td>
   </tr>
 </table>
 
+<br/>
+<!-- BarcodeLookup -->
 
 <table>
   <tr>
@@ -420,11 +465,14 @@ TODO Screenshot
     <td>Looks up information on an item based on barcode</td>
     <td>Barcode</td>
   </tr>
+  <tr>
+    <td></td>
+    <td>ItemList</td>
+  </tr>
 </table>
 
 ## User
 
-<br/>
 <!-- USER CREATE-->
 
 <table>
@@ -439,7 +487,7 @@ TODO Screenshot
 
   <tr>
     <td>Allow user to choose a unique name</td>
-    <td>TBD</td>
+    <td>UserData</td>
   </tr>
 
   <tr>
@@ -474,11 +522,71 @@ TODO Screenshot
 
   <tr>
     <td>Verify that the user has an account</td>
-    <td>TBD</td>
+    <td>UserData</td>
   </tr>
 
   <tr>
-    <td>Load the user's data from the database</td>
+    <td>Perform login sequence for valid users</td>
+    <td></td>
+  </tr>
+
+</table>
+
+<br/>
+<!-- USER UPDATE-->
+
+<table>
+  <tr>
+    <th colspan="2">UserUpdate</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Allow for the user to update their username</td>
+    <td>UserData</td>
+  </tr>
+
+  <tr>
+    <td>Allow for the user to update their password</td>
+    <td></td>
+  </tr>
+
+</table>
+
+<br/>
+<!-- USER DATA-->
+
+<table>
+  <tr>
+    <th colspan="2">UserData</th>
+  </tr>
+
+  <tr>
+    <th>Responsibilities</th>
+    <th>Collaborators</th>
+  </tr>
+
+  <tr>
+    <td>Access the user's username from the database</td>
+    <td>Item</td>
+  </tr>
+
+  <tr>
+    <td>Access the user's items database</td>
+    <td>Tag</td>
+  </tr>
+
+  <tr>
+    <td>Access the user's tags from database</td>
+    <td>Image</td>
+  </tr>
+
+  <tr>
+    <td>Access the user's images from database</td>
     <td></td>
   </tr>
 
