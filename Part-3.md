@@ -1,1 +1,3 @@
-# Part 3
+# OOP Design
+
+see `doc/puml/classDiagram.svg`
