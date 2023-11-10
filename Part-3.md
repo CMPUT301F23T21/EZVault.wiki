@@ -11,5 +11,8 @@ Overall functions are still the same, just some UI changes here and there
 ![Delete items](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/69a680e7-427f-4367-a230-17008f41623d)
 ![View Item](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/cc202632-af20-4613-bea0-9396b13ef670)
 
+# Storyboard
+Changed the order of how items are viewed and edited/deleted
+![story](https://github.com/CMPUT301F23T21/EZVault/assets/28428316/a721e907-0310-47c1-887f-7ba6f79b1891)
 
 
