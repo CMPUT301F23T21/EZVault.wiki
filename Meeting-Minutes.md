@@ -27,9 +27,15 @@ Keith: Scanner
 
 # 2023-11-12
 Touched base with what everyone has done and what everyone is planning to work on
+
 Corbin: Filtering/Sorting
+
 Nick: Taking photos
+
 Elwin: More UI
+
 Ziyan: Text Watcher and DatePicker fragment
+
 Elton: Scanning
+
 Keith:
