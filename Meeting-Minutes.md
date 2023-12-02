@@ -34,3 +34,7 @@ Elwin: More UI
 Ziyan: Text Watcher and DatePicker fragment  
 Elton: Scanning  
 Keith:  
+
+# 2023-12-02
+Touching base to figure out what else needs to be done and laying out presentation order
+
