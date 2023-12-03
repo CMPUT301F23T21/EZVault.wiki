@@ -1,4 +1,4 @@
-# US 01.01.01 [#1](#1)
+# US 01.01.01 [#1](../issues/1)
 - A `User` object owns an `ItemList` object
 - A user is able to add a new item with the specified fields
 TODO screenshots
