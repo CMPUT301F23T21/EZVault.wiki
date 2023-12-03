@@ -7,4 +7,4 @@ TODO
 
 # Documentation
 - javadocs generated in `doc/`
-- see [Part 4 Documentation](Part 4 Documentation)
+- see [Part 4 Documentation](Part-4-Documentation)
