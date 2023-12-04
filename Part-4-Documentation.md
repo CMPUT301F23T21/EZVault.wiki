@@ -42,7 +42,14 @@ From there, the user can enter into an edit mode and edit details of the item.
 </details>
 
 ## [US 01.04.01](../issues/4)
-TODO
+On the same view, where the use can see details and enter edit mode, you can delete the item, which will prompt the user if they are sure.
+
+<details>
+<summary>Screenshot</summary>
+
+![Screenshot_20231204_103406](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/178efa75-0b65-469e-aa7b-0d5d315c5d85)
+
+</details>
 
 # List of Items
 ## [US 02.01.01]
