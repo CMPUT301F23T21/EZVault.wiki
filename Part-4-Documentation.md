@@ -3,7 +3,11 @@
 - A `User` object owns an `ItemList` object
 - A user is able to add a new item with the specified fields
 
-TODO screenshot
+<details> 
+  <summary>Screenshots</summary>
+   Test
+</details>
+
 
 ## [US 01.02.01](../issues/2)
 In the Items view, the user can click on an item and view the details of the item.
