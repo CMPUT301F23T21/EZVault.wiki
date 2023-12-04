@@ -5,7 +5,11 @@
 
 <details> 
   <summary>Screenshots</summary>
-   Test
+   
+![Screenshot_20231204_102153](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/cdf87cdb-1c09-4713-8829-344456d77a49)
+![Screenshot_20231204_102147](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/3ae101f6-f7f3-4a62-9a17-447ab9432478)
+
+
 </details>
 
 
