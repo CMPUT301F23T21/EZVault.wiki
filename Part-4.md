@@ -13,5 +13,5 @@ TODO
 TODO
 
 # Documentation
-- javadocs generated in `doc/`
+- javadocs generated in `doc/out`
 - see [Part 4 Documentation](Part-4-Documentation)
