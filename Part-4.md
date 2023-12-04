@@ -7,6 +7,8 @@ For brevity's sake, several getters and setters may be left out, as well as the 
 </details>
 
 # Story Board
+![image](https://github.com/CMPUT301F23T21/EZVault/assets/94282277/81a280dc-1d1a-49aa-97f1-e4ddab3dfa28)
+
 
 # Mockup
 ![image](https://github.com/CMPUT301F23T21/EZVault/assets/94282277/b6e782c9-1665-462c-991a-f02eeac94ef9)
