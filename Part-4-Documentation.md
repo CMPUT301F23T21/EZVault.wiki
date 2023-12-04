@@ -14,7 +14,13 @@
 ## [US 01.02.01](../issues/2)
 In the Items view, the user can click on an item and view the details of the item.
 
-TODO screenshot
+<details>
+<summary>Screenshots</summary>
+![Screenshot_20231204_102153](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/007d679c-f47f-44ea-aa7d-0eb37d61b5b4)
+![Screenshot_20231204_102147](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/02dfcd67-aab3-4900-9c9f-e7ae42033157)
+
+
+</details>
 
 ## [US 01.03.01](../issues/3)
 In the Items view, the user can click on an item and view the details of the item.
