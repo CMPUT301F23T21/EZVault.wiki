@@ -52,16 +52,16 @@ On the same view, where the use can see details and enter edit mode, you can del
 </details>
 
 # List of Items
-## [US 02.01.01]
+## [US 02.01.01](../issues/5)
 
 
-## [US 02.02.01]
+## [US 02.02.01](../issues/6)
 
 
-## [US 02.03.01]
+## [US 02.03.01](../issues/7)
 
 
-## [US 02.04.01]
+## [US 02.04.01](../issues/8)
 
 
 ## [US 02.05.01]
