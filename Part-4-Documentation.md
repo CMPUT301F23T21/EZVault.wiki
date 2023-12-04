@@ -81,16 +81,42 @@ On the item list view, you are able to select the pencil icon and select several
 
 </details>
 
-## [US 02.04.01](../issues/8)
+## [US 02.04.01](../issues/8) - US 02.07.01
 
-
-## [US 02.05.01]
-
-
-## [US 02.06.01]
-
-
-## [US 02.07.01]
+All of these options are available to the user from the filter / sort button on the item list screen. 
 
 
 # Tags
+
+## US 03.01.01
+
+On the tags view, the user can press the plus symbol and will be prompted with a dialogue to create the tag.
+
+## US 03.02.01 & US 03.03.01
+
+In the items view, you can select the pencil and select as many items as you want. You can then press the tag icon and list out the tags you want separated with a comma.
+
+## US 03.04.01 & US 03.05.01
+Both of these features are provided within the previously mentioned filter/sort screen, which can be accessed from the item list view.
+
+# Photographs
+
+## US 04.01.01
+When editing or creating an item, a camera icon will be present. When clicked you will be able to take a picture.
+
+## US 04.02.01
+Similar to the previous user story, except the user should click the gallery icon.
+
+## US 04.03.01
+When editing an item, a negative symbol will appear by the images which will allow you to delete them.
+
+# Scanning
+## US 05.01.01
+When editing or adding an item, you may click the icon on the serial number and, using an image from your gallery, possibilities will be added to the autocomplete of the Serial Number text field.
+
+## US 05.02.01
+When editing or adding an item, you may click the icon on the description and you will launch into a scanning activity, which may result in your item's description being automatically found.
+
+# Profile
+## US 06.01.01
+This is ensured on the register screen and a warning is given.
