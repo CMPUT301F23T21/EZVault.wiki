@@ -53,13 +53,33 @@ On the same view, where the use can see details and enter edit mode, you can del
 
 # List of Items
 ## [US 02.01.01](../issues/5)
+The user has a screen where they can view all of their items in a linear fashion.
 
+<details><summary>Screenshot</summary>
+
+![Screenshot_20231204_103805](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/53eb8e97-c74d-4910-9ee3-e0544c741ec2)
+
+</details>
 
 ## [US 02.02.01](../issues/6)
+On the view, where the use can see their list of items, a total value is also provided.
 
+<details><summary>Screenshot</summary>
+
+![Screenshot_20231204_103805](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/53eb8e97-c74d-4910-9ee3-e0544c741ec2)
+
+</details>
 
 ## [US 02.03.01](../issues/7)
 
+On the item list view, you are able to select the pencil and select several items, which can be deleted upon confirmation.
+
+<details><summary>Screenshot</summary>
+
+![Screenshot_20231204_104003](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/2d18aa28-a80b-4da5-a32f-47a3a3da7fe6)
+
+
+</details>
 
 ## [US 02.04.01](../issues/8)
 
