@@ -29,7 +29,17 @@ In the Items view, the user can click on an item and view the details of the ite
 In the Items view, the user can click on an item and view the details of the item.
 From there, the user can enter into an edit mode and edit details of the item.
 
-TODO screenshot
+<details>
+<summary>Screenshots</summary>
+
+![Screenshot_20231204_103026](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/c37f7cd2-f3af-4af5-a5e9-68b6920149c1)
+
+![Screenshot_20231204_103155](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/c6683d03-e12d-4ce6-88b7-b6a3e17f260d)
+
+![Screenshot_20231204_103224](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/19471d4b-f7ff-47c8-a60f-4bdecae237a7)
+
+
+</details>
 
 ## [US 01.04.01](../issues/4)
 TODO
