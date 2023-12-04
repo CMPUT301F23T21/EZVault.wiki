@@ -72,7 +72,7 @@ On the view, where the use can see their list of items, a total value is also pr
 
 ## [US 02.03.01](../issues/7)
 
-On the item list view, you are able to select the pencil and select several items, which can be deleted upon confirmation.
+On the item list view, you are able to select the pencil icon and select several items, which can be deleted upon confirmation.
 
 <details><summary>Screenshot</summary>
 
