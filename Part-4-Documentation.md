@@ -5,10 +5,8 @@
 
 <details> 
   <summary>Screenshots</summary>
-   
-![Screenshot_20231204_102153](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/cdf87cdb-1c09-4713-8829-344456d77a49)
-![Screenshot_20231204_102147](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/3ae101f6-f7f3-4a62-9a17-447ab9432478)
-
+![Screenshot_20231204_102617](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/6a373a69-3d45-4194-8ede-95431db6e7c2)
+![Screenshot_20231204_102624](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/2dbe62af-cf64-41b0-99b0-f70b7eb9d7c5)
 
 </details>
 
