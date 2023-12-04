@@ -5,6 +5,7 @@
 
 <details> 
   <summary>Screenshots</summary>
+
 ![Screenshot_20231204_102617](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/6a373a69-3d45-4194-8ede-95431db6e7c2)
 
 ![Screenshot_20231204_102624](https://github.com/CMPUT301F23T21/EZVault/assets/144505555/2dbe62af-cf64-41b0-99b0-f70b7eb9d7c5)
