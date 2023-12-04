@@ -1,5 +1,5 @@
 # UML
-For brevity's sake, several getters and setters may be left out, as well as the fragments extending the `Fragment` class.
+For brevity's sake, several getters and setters may be left out, as well as the fragments's details extending the `Fragment` class.
 <details><summary>Reveal Images</summary>
 TODO
 </details>
