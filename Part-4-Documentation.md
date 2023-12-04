@@ -2,13 +2,19 @@
 ## [US 01.01.01](../issues/1)
 - A `User` object owns an `ItemList` object
 - A user is able to add a new item with the specified fields
-TODO screenshots
+
+TODO screenshot
 
 ## [US 01.02.01](../issues/2)
-TODO
+In the Items view, the user can click on an item and view the details of the item.
+
+TODO screenshot
 
 ## [US 01.03.01](../issues/3)
-TODO
+In the Items view, the user can click on an item and view the details of the item.
+From there, the user can enter into an edit mode and edit details of the item.
+
+TODO screenshot
 
 ## [US 01.04.01](../issues/4)
 TODO
