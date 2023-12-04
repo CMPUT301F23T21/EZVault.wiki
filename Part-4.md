@@ -2,8 +2,10 @@
 <details><summary>Reveal Images</summary>
 TODO
 </details>
+
 # Story Board
 TODO
+
 # Mockup
 TODO
 
