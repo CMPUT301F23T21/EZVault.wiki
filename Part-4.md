@@ -1,3 +1,5 @@
+before running UI tests, ensure the app has camera permissions
+
 # UML
 For brevity's sake, several getters and setters may be left out, as well as the fragments's details extending the `Fragment` class.
 <details><summary>Reveal Diagram</summary>
